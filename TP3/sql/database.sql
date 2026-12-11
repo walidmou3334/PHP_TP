@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS husa_chat
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE husa_chat;
+
+CREATE TABLE IF NOT EXISTS messages (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    pseudonyme VARCHAR(50) NOT NULL,
+    message TEXT NOT NULL,
+    date_envoi TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
